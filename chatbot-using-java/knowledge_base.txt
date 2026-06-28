@@ -1,0 +1,41 @@
+# ============================================================
+# KNOWLEDGE BASE for the Java AI Chatbot
+# ============================================================
+# Format of each line:
+#   keyword1,keyword2,keyword3|Response one~Response two~Response three
+#
+# - Keywords are comma-separated (no spaces needed, but allowed).
+# - You can give MULTIPLE possible responses separated by "~" --
+#   the bot picks one at random so replies feel more natural.
+# - Use {name} inside a response to insert the user's name, if known.
+# - Lines starting with # are comments and are ignored.
+# - To "train" the bot on a new FAQ, just add a new line below!
+# ============================================================
+
+hello,hi,hey,greetings,yo|Hello there! 👋 How can I help you today?~Hi! Great to see you. What can I do for you?~Hey! I'm here to help — ask me anything.
+good morning,morning|Good morning! ☀️ Hope you have a great day. How can I help?
+good evening,evening|Good evening! How can I help you tonight?
+bye,goodbye,see you,exit,quit|Goodbye{name}! Have a wonderful day. 👋~See you soon! Feel free to come back anytime.
+thanks,thank you,thx,appreciate|You're welcome{name}! Happy to help. 😊~Anytime! Let me know if you need anything else.
+how are you,how're you|I'm just a program, but I'm running great and ready to help! How about you?
+who are you,what are you,your name|I'm a Java-based AI chatbot built for handling FAQs using rule-based NLP. You can call me JavaBot!~I'm JavaBot, a chatbot built in Java with simple natural language processing.
+what can you do,your capabilities,help me,what do you do|I can chat about general questions, answer FAQs about hours, contact info, pricing, and even help with basic Java programming questions. Try asking me something!
+working hours,open hours,business hours,when are you open|We're open Monday to Saturday, 9 AM to 6 PM. Closed on Sundays and public holidays.
+location,address,where are you located,where is your office|We're located at 123 Tech Park, Patna, Bihar. Come visit us anytime during working hours!
+contact,phone number,email,how do i contact you,reach you|You can reach us at support@example.com or call +91-98765-43210.
+price,cost,pricing,how much|Pricing depends on the plan you choose. Could you tell me which product or service you're asking about?
+refund,return policy,cancel order|Our refund policy allows returns within 7 days of purchase with the original receipt. Would you like help starting a refund?
+payment,pay,payment methods,upi,credit card|We accept UPI, credit/debit cards, and net banking. All payments are processed securely.
+order status,track order,where is my order|To check your order status, please share your order ID and I'll guide you on tracking it.
+java,programming,code,coding help|I'd love to help with Java! Are you stuck on syntax, OOP concepts, exceptions, or something else specific?
+nlp,natural language processing|NLP stands for Natural Language Processing — techniques that let computers understand human language, like tokenizing sentences and matching keywords, which is exactly what I use to chat with you!
+machine learning,ml,ai,artificial intelligence|I currently use rule-based logic with keyword matching rather than a trained ML model, but I log every question I can't answer so a real ML model could be trained on it later!
+joke,make me laugh,funny|Why do programmers prefer dark mode? Because light attracts bugs! 🐛~Why did the Java developer wear glasses? Because they couldn't C#! 😄
+weather,temperature,rain,is it raining|I can't check live weather yet, but you could ask your phone's weather app — I'm best with FAQs and chit-chat!
+project,assignment,college,task,submission|This chatbot is actually a great example project — it covers Java, NLP basics, rule-based logic, FAQ handling, and a GUI all in one!
+feedback,suggestion,complaint,issue|I'm sorry to hear that. Please describe the issue and our support team will follow up with you.
+gui,interface,looks nice,design|Thanks! This chat window was built using Java Swing with custom chat bubbles for a clean, modern look.
+who made you,who created you,your developer|I was built as a Java project demonstrating chatbot design with NLP and a GUI — a great showcase of full-stack thinking in one app!
+favorite color,favourite colour|I'd say green — like a healthy compiler with zero errors! 💚
+time,what time is it,current time|I don't have access to the system clock right now, but your device's clock will have the exact time!
+help,support,assist|Sure, I'm here to help! You can ask about our hours, contact details, pricing, refunds, Java programming, or just chat.
